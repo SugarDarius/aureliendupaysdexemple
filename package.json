@@ -70,7 +70,7 @@
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "ultracite": "^8.3.1"
+    "ultracite": "^8.3.2"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.25.1"
 }
