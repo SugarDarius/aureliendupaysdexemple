@@ -72,5 +72,5 @@
     "typescript": "^7.0.2",
     "ultracite": "^8.3.2"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.28.0"
 }
