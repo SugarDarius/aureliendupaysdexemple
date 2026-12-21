@@ -26,7 +26,7 @@
     "@t3-oss/env-nextjs": "^0.13.11",
     "@tailwindcss/typography": "^0.5.20",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/functions": "^4.0.4",
+    "@vercel/functions": "^4.0.5",
     "@vercel/speed-insights": "^2.1.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -70,7 +70,7 @@
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
-    "ultracite": "^8.3.2"
+    "ultracite": "^8.4.0"
   },
   "packageManager": "pnpm@12.30.1"
 }
