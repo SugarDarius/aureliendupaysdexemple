@@ -26,7 +26,7 @@
     "@t3-oss/env-nextjs": "^0.13.11",
     "@tailwindcss/typography": "^0.5.20",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/functions": "^4.0.5",
+    "@vercel/functions": "^4.0.6",
     "@vercel/speed-insights": "^2.1.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -52,7 +52,7 @@
     "swr": "^2.5.1",
     "tailwind-merge": "^3.7.3",
     "tailwindcss-animate": "^1.0.7",
-    "three": "^0.187.0",
+    "three": "^0.188.0",
     "vaul": "^1.1.2",
     "zod": "^4.6.7",
     "zustand": "^5.1.0"
